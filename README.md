@@ -2,7 +2,7 @@
     =====================================
     generator=datazen
     version=3.2.4
-    hash=6a0595aa219fa2cd5dab1a4e899ea728
+    hash=bf9d4bf53b1e95457d4655990c2e0334
     =====================================
 -->
 
@@ -23,7 +23,7 @@ Live (demo) control servers run on AWS free-tier resources.
 | [`telemetry_demo`](https://libre-embedded.com/telemetry_demo/#rx/rx:timestamp,sequence) | A demo application that demonstrates telemetry transmission and reception via UDP. |
 | [`collection`](https://libre-embedded.com/collection/#wave1,hide-tabs/wave1:sin,cos) | An application showcasing multiple runtime control features. |
 | [`process`](https://libre-embedded.com/process/#process_dev/process_dev:uptime) | An external process controller example (i.e. game server, COTS software integration). |
-| [`audio visual`](https://www.youtube.com/@cosmic-insurgency) | Brain food. |
+| [`briefings`](https://libre-embedded.com/briefings) | [Cosmic Insurgency](https://www.youtube.com/@cosmic-insurgency) `briefing transcripts`. |
 
 ---
 
@@ -84,4 +84,4 @@ email `v@libre-embedded.com` with business inquiries)
 |------|------|
 | `Amazon` | fulfillment-center payload robotics safety sub-system firmware |
 | `SpaceX` | avionics hardware development-and-test technologies for full-vehicle integration testing and rapid iteration therein |
-| `Cosmic Insurgency` | broadcasting technologies for [internet culture](https://www.youtube.com/@cosmic-insurgency) |
+| [`Cosmic Insurgency`](https://www.youtube.com/@cosmic-insurgency) | Broadcast-entertainment technologies. |
